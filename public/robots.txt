@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://optyp-com.github.io/optyp.github.io/sitemap.xml
